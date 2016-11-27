@@ -4,7 +4,12 @@
 git clone https://github.com/lizbai0821/Spark-dist.git /opt/spark_test
 ```
 2. Check master, slaves ip and host name
+3. Check ssh with key ... if not ok `ssh-keygen`
 3. Check java version (ensure it is 1.8 otherwise install java 8 from `/opt/spark_test/java-dist`)
+4. Ensure init env start @ profile.d 
+```
+sudo ln -s /opt/spark_test/init.sh /etc/profile.d/
+```
 4. Change configuration in `/opt/spark_test/hadoop-dist/etc/hadoop/core-site.xml`
   * fs.defaultFS
 6. Change configuration in `/opt/spark_test/hadoop-dist/etc/hadoop/slaves`
@@ -15,6 +20,10 @@ git clone https://github.com/lizbai0821/Spark-dist.git /opt/spark_test
 8. Rsync all things to slaves
 ```
 cat /opt/spark_test/hadoop-dist/etc/hadoop/slaves | xargs -i -P 3 rsync -avz /opt/spark_test {}:/opt/
+```
+9. init hadoop 
+```
+hadoop namenode -format
 ```
 9. Start Hadoop HDFS
 ```
