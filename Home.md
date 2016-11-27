@@ -29,6 +29,7 @@ cat /opt/spark_test/hadoop-dist/etc/hadoop/slaves | xargs -i -P 3 rsync -avz /op
 13. Run sample application
 14. Check the spark configuration and data locality through `http://master:4040`
 15. Run the benchmark
+
 ### Remark
 * NameNode heap: 4GB
 * DataNode Heap: 1GB
