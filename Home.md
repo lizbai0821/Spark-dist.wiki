@@ -65,5 +65,8 @@ line 18 : val Path: String = "hdfs://dbg11:8020/user/root/test/voice_call_parque
 * NameNode heap: 4GB
 * DataNode Heap: 1GB
 ```
+# Backup git repo
 git config http.sslVerify false
+https://fafaoc.net/git/spark_test.git
+https://github.com/lizbai0821/Spark-dist.git
 ```
