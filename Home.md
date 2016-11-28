@@ -1,8 +1,8 @@
 # Testing flow 
 1. Checkout this repo to `/opt/spark_test`
-```
-git clone https://github.com/lizbai0821/Spark-dist.git /opt/spark_test
-```
+  ```
+  git clone https://github.com/lizbai0821/Spark-dist.git /opt/spark_test
+  ```
 2. Check master, slaves ip and host name
 3. Check ssh with key ... if not ok `ssh-keygen`
 3. Check java version (ensure it is 1.8 otherwise install java 8 from `/opt/spark_test/java-dist`)
