@@ -64,3 +64,6 @@ line 18 : val Path: String = "hdfs://dbg11:8020/user/root/test/voice_call_parque
 ### Remark
 * NameNode heap: 4GB
 * DataNode Heap: 1GB
+```
+git config http.sslVerify false
+```
