@@ -8,4 +8,5 @@
 * Get some example from `/BH_parquet2` and `/BH_parquet` in HDFS
   * get the size of a row group 
   * get the size of metadata
+* Get the queries from `/opt/spark_test/tools/src`
 # Steps for testing spark
