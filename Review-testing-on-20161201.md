@@ -10,5 +10,13 @@
   * get the size of a row group 
   * get the size of metadata
 * Get the queries from `/opt/spark_test/tools/src`
+* Remove debug message
+* Reduce early stop taking element
 
 # Steps for testing spark
+
+# Commands for switching spark
+```
+/opt/spark/spark-dist/sbin/stop-all.sh
+ln -sfn /opt/spark/
+```
