@@ -12,7 +12,9 @@
 * Get the queries from `/opt/spark_test/tools/src`
 * Remove debug message
 * Reduce early stop taking element
-
+# Prepare files to upload 
+* New 5 Spark-dist 
+* Parquet tools (from parqet-mr)
 # Steps for testing spark
 
 # Commands for switching spark
@@ -20,7 +22,6 @@
 /opt/spark/spark-dist/sbin/stop-all.sh
 ln -sfn /opt/spark/
 ```
-
 #Inspection
 
 Parquet File | File Size | # of Row group num | # of tuple of row group | Total size of row group (bytes)(decompress)
