@@ -22,8 +22,10 @@ ln -sfn /opt/spark/
 ```
 
 #Inspection
-| Parquet File|File Size|# of Row group num|# of tuple of row group|Total size of row group (bytes)(decompress)|
-| ------------- |:-------------:| -----:|
-| Huawei Parquet 1|1590779|1|11448|2080199|
-| Huawei Parquet 2|985668|1|4438|1014732|
-| Polyu  |1694231|1|31871|2904989|
+
+Parquet File | File Size | # of Row group num | # of tuple of row group | Total size of row group (bytes)(decompress)
+--- | --- | --- | --- | ---
+Huawei Parquet 1 | 1590779 | 1 | 11448 | 2080199
+Huawei Parquet 2 | 985668 | 1 | 4438 | 1014732
+Polyu | 1694231 | 1 | 31871 | 2904989
+
