@@ -15,6 +15,7 @@
 # Prepare files to upload 
 * New 5 Spark-dist 
 * Parquet tools (from parqet-mr)
+
 # Steps for testing spark
 
 # Commands for switching spark
