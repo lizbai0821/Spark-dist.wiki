@@ -12,7 +12,7 @@
 * ~~Get the queries from `/opt/spark_test/tools/src`~~
 * ~~Remove debug message~~
 * Reduce early stop taking element
-* Repack spark DataLoad with `repartition()` before `write()`
+* ~~Repack spark DataLoad with `repartition()` before `write()`~~
 * ~~Pack Mac Pro maven ivy dep~~
 # Prepare files to upload 
 * New 5 Spark-dist 
