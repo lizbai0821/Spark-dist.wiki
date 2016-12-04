@@ -5,15 +5,15 @@
 * Range query and some select query is strange with limit operator ( caching ??)
 
 # ToDo
-* Prepare again Spark dist, test all again (ask Kaize to do) 
-* Get some example from `/BH_parquet2` and `/BH_parquet` in HDFS
+* ~~Prepare again Spark dist, test all again (ask Kaize to do) ~~
+* ~~Get some example from `/BH_parquet2` and `/BH_parquet` in HDFS~~
   * get the size of a row group 
   * get the size of metadata
-* Get the queries from `/opt/spark_test/tools/src`
-* Remove debug message
+* ~~Get the queries from `/opt/spark_test/tools/src`~~
+* ~~Remove debug message~~
 * Reduce early stop taking element
 * Repack spark DataLoad with `repartition()` before `write()`
-* Pack Mac Pro maven ivy dep
+* ~~Pack Mac Pro maven ivy dep~~
 # Prepare files to upload 
 * New 5 Spark-dist 
 * Parquet tools (from parqet-mr)
