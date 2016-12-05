@@ -42,7 +42,8 @@ Polyu | 1694231 | 1 | 31871 | 2904989
 3. Run spark-dist (stock vs 5)
 4. Consider remove data cache
 4. Lower down parquet block size and run 
-```
+```scala
+// add to LoadData.scala
 val blockSize = 1024 * 1024 * 16      // 16MB
 sc.hadoopConfiguration.setInt( "dfs.blocksize", blockSize )
 sc.hadoopConfiguration.setInt( "parquet.block.size", blockSize )
