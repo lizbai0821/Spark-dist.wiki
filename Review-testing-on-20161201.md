@@ -36,6 +36,11 @@ Polyu | 1694231 | 1 | 31871 | 2904989
 # flow
 1. Upload data (me)
 2. Load parquet with new benchmark
-3. Run spark-dust and tuning 
+3. Run spark-dist and tuning 
+4. Consider remove data cache
 4. Lower down parquet block size and run 
-
+```
+val blockSize = 1024 * 1024 * 16      // 16MB
+sc.hadoopConfiguration.setInt( "dfs.blocksize", blockSize )
+sc.hadoopConfiguration.setInt( "parquet.block.size", blockSize )
+```
