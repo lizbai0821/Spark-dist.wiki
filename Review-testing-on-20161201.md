@@ -35,8 +35,9 @@ Polyu | 1694231 | 1 | 31871 | 2904989
 
 # flow
 1. Upload data (me)
-2. Load parquet with new benchmark
-3. Run spark-dist and tuning 
+2. Load parquet with new benchmark jar 
+<http://fafaoc.net/spark/benchmark.tar>
+3. Run spark-dist (stock vs 5)
 4. Consider remove data cache
 4. Lower down parquet block size and run 
 ```
