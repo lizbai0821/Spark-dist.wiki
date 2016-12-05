@@ -37,8 +37,8 @@ Polyu | 1694231 | 1 | 31871 | 2904989
 1. Upload data (me)
 2. Load parquet with new benchmark jar 
 <http://fafaoc.net/spark/benchmark.tar>
-* without BH
-* with BH
+  * without BH
+  * with BH
 3. Run spark-dist (stock vs 5)
 4. Consider remove data cache
 4. Lower down parquet block size and run 
