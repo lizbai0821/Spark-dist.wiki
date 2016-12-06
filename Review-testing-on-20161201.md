@@ -68,6 +68,8 @@ spark.read.parquet("hdfs:///user/root/test/BH_voice_call_parquet_repartition/las
 ln -sfn /opt/spark_test/sparksql/spark-sql_2.11-2.1.0-SNAPSHOT-POLYU-4.jar /opt/spark_test/spark-dist/jars/spark-sql_2.11-2.1.0-SNAPSHOT-POLYU.jar
 ```
 # 20161206 Steps
+1. Test Huawei IO 
+1. Inspect spark application log to find strangler executor
 1. Load Raw Parquet
 2. Test base line and our approach again
 3. Get row group statistic
