@@ -61,3 +61,9 @@ spark.read.parquet("hdfs:///user/root/test/BH_voice_call_parquet_repartition/las
 spark.read.parquet("hdfs:///user/root/test/BH_voice_call_parquet_repartition/last_msisdn=9").repartition(6).write.parquet("hdfs:///user/root/test/BH_voice_call_parquet_repartition_16/last_msisdn=9")
 spark.read.parquet("hdfs:///user/root/test/BH_voice_call_parquet_repartition/last_msisdn=NULL").repartition(6).write.parquet("hdfs:///user/root/test/BH_voice_call_parquet_repartition_16/last_msisdn=NULL")
 ```
+
+
+```
+#link sparkSQL jar
+ln -sfn /opt/spark_test/sparksql/spark-sql_2.11-2.1.0-SNAPSHOT-POLYU-4.jar /opt/spark_test/spark-dist/jars/spark-sql_2.11-2.1.0-SNAPSHOT-POLYU.jar
+```
