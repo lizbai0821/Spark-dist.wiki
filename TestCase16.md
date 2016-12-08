@@ -85,7 +85,7 @@ object TestCase16 {
     str2="++++++> Query #2 Run time: " + (endtime-starttime)/1000000000.0+"\n"
     pw.write(str+str2)
 
-/*
+
     starttime = System.nanoTime()
     val result3 = spark.sql("select * from VOICE_CALL where starttime > 1435081600 AND " +
       "(formatcallerno=2 or callerno=10546502 or calledno=20526720 or ORGCALLEDNO=155 or formatcalledno=553688)" +
@@ -96,7 +96,7 @@ object TestCase16 {
     str2="++++++> Query #3 Run time: " + (endtime-starttime)/1000000000.0+"\n"
     pw.write(str+str2)
 
-*/
+
     starttime = System.nanoTime()
     val result4 = spark.sql("select * from VOICE_CALL where starttime > 1435081600 AND " +
      "(FORMATCALLERNO = 2 or CALLERNO = 2 or callerno=10546502 or ORGCALLEDNO = 115 or CALLEDNO = 0 or calledno=20526720 or FORMATCALLEDNO = 553310)" +
@@ -107,7 +107,7 @@ object TestCase16 {
     str2="++++++> Query #4 Run time: " + (endtime-starttime)/1000000000.0+"\n"
     pw.write(str+str2)
 
-/*
+
     starttime = System.nanoTime()
     val result5 = spark.sql("select * from VOICE_CALL where starttime > 1435081600 AND " +
     "((FORMATCALLERNO > 0 and FORMATCALLERNO < 100) or (CALLERNO > 10545100 and CALLERNO <10545600) or (ORGCALLEDNO > 150 and ORGCALLEDNO < 200) or (FORMATCALLEDNO > 551200 and FORMATCALLEDNO < 551700))" +      
@@ -127,7 +127,7 @@ object TestCase16 {
     str="======> "+result_size
     str2="++++++> Query #6 Run time: " + (endtime-starttime)/1000000000.0+"\n"
     pw.write(str+str2)
-*/   
+  
 
     pw.close()
 
