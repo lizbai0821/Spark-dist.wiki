@@ -74,3 +74,8 @@ ln -sfn /opt/spark_test/sparksql/spark-sql_2.11-2.1.0-SNAPSHOT-POLYU-4.jar /opt/
 2. Test base line and our approach again
 3. Get row group statistic
 4. Revise all query to suitable selectivity 
+
+
+```
+for x in 1..10; do bash -c "/opt/spark_test/spark-dist/bin/spark-submit --class TestCase0 --master spark://dbg11:7077 /opt/spark_test/tools/target/scala-2.11/benchmarking_2.11-1.0.jar 4P$x hdfs:///user/root/test/voice_call_parquet_BH /root &> out$x &"; done
+```
