@@ -1,4 +1,4 @@
-```
+```scala
 spark.conf.set("spark.sql.parquet.compression.codec", "uncompressed")
 
 val blockSize = 1024 * 1024 * 16
