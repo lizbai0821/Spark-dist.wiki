@@ -76,11 +76,11 @@ ln -sfn /opt/spark_test/sparksql/spark-sql_2.11-2.1.0-SNAPSHOT-POLYU-4.jar /opt/
 4. Revise all query to suitable selectivity 
 
 
-```
+```bash
 for x in 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; do bash -c "/opt/spark_test/spark-dist/bin/spark-submit --class TestCase0 /opt/1205_spark_test/tools/target/scala-2.11/benchmarking_2.11-1.0.jar $(($x + 4)) hdfs:///BH_parquet_16 /root &> out$x &"; done
 ```
 
 
-```
-cat /opt/spark_test/spark-dist/conf/slaves | xargs -i -P 3 ssh {} bash -c 'for x in 1, 2, 3, 4, 5, 6, 7, 8, 9, 10; do bash -c "/opt/spark_test/spark-dist/bin/spark-submit --class TestCase0 /opt/1205_spark_test/tools/target/scala-2.11/benchmarking_2.11-1.0.jar $(($x + 4)) hdfs:///BH_parquet_16 /root &> out$x &"; done'
+```bash
+cat /opt/spark_test/spark-dist/conf/slaves | xargs -i -P 3 ssh {} 'for x in 1 2 3 4 5 6 7 8 9 10; do bash -c "/opt/spark_test/spark-dist/bin/spark-submit --class TestCase0 /opt/1205_spark_test/tools/target/scala-2.11/benchmarking_2.11-1.0.jar $(($x + 4)) hdfs:///BH_parquet_16 /root &> out$x &"; done'
 ```
