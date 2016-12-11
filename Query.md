@@ -26,5 +26,5 @@ select cs_refid,ngn_refid,starttime,millisec,service_type,reserved1,reserved2,re
 ```
 Q11
 ```
-select cs_refid,ngn_refid,starttime,millisec,service_type,reserved1,reserved2,reserved3,reserved4,reserved5 where starttime > 1435081600 AND formatcallerno=2 or callerno=10546502 or calledno=20526720 or ORGCALLEDNO=155 or formatcalledno=553688 AND starttime < 1435133000 limit 5000
+select cs_refid,ngn_refid,starttime,millisec,service_type,reserved1,reserved2,reserved3,reserved4,reserved5 from VOICE_CALL where starttime > 1435081600 AND formatcallerno=2 or callerno=10546502 or calledno=20526720 or ORGCALLEDNO=155 or formatcalledno=553688 AND starttime < 1435133000 limit 5000
 ```
